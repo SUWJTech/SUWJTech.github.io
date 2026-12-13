@@ -61,8 +61,8 @@ Qiushuo Chen, **Wenjie Su**, Junlei Chen, Ying Fan, and Yiming Fang.
 ## Conference papers
 
 - **[AGFTNet: Learning Reliable Spatio-Temporal Risk Patterns From Sparse Data for Urban Traffic Accident Early Warning Systems](https://doi.org/10.1109/WFCS67029.2026.11511602)**. **Wenjie Su**, En Fan, Qi Li, Zhaoxi Fang, Yifan Huang, and Yuxuan Chen. *IEEE WFCS*, pp. 1–5, 2026.
-- **[An End-to-End Detection and Segmentation Model for Container Surface Damage Based on YOLOv11](https://ieeexplore.ieee.org/document/11409689)**. **Wenjie Su** and Ningyao Yu. *IEEE EIECC*, 2025.
-- **[Autonomous Localization Methods for Greenhouse Robot Navigation in Uncertain Environments: A Review](https://ieeexplore.ieee.org/document/11213497)**. Junqi Gong, En Fan, Zhenxin Wu, and **Wenjie Su**. *IEEE IoTAAI*, 2025.
+- **[An End-to-End Detection and Segmentation Model for Container Surface Damage Based on YOLOv11](https://doi.org/10.1109/EIECC67963.2025.11409689)**. **Wenjie Su** and Ningyao Yu. *IEEE EIECC*, 2025.
+- **[Autonomous Localization Methods for Greenhouse Robot Navigation in Uncertain Environments: A Review](https://doi.org/10.1109/IoTAAI66837.2025.11213497)**. Junqi Gong, En Fan, Zhenxin Wu, and **Wenjie Su**. *IEEE IoTAAI*, 2025.
 
 # Patents and Software
 
